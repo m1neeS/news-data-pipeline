@@ -32,7 +32,7 @@ NewsAPI (Source)
 
 1. Clone repo
 ```bash
-git clone https://github.com/USERNAME/news-data-pipeline.git
+git clone https://github.com/m1neeS/news-data-pipeline.git
 cd news-data-pipeline
 ```
 
